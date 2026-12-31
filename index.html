@@ -20,7 +20,7 @@ footer{text-align:center;margin:28px auto;padding:0 16px}footer b{font-weight:60
 @media(max-width:800px){.top{flex-wrap:wrap;padding-top:14px;gap:10px}.mark{font-size:1.1rem}.logo{width:33px;height:33px}nav{order:3;width:100%;justify-content:space-between;gap:0}.nav{justify-content:center;gap:6px;font-size:.9rem;padding:11px 0}.nav svg{width:16px}.hero{grid-template-columns:1fr;gap:12px;margin-bottom:23px}.stats{padding:15px 19px;flex-direction:row;align-items:center;justify-content:space-between}.graph{margin:0;gap:20px;flex:1}.stats>.between{display:none}.ring{height:79px;padding:7px}.ring b{font-size:1.19rem}.ring small{font-size:.75rem}.nums{display:flex;justify-content:space-around}.nums .between{flex-direction:column;gap:0;line-height:1.8;font-size:.83rem}.nums b{font-size:1.13rem}.dot{margin-right:4px;width:7px;height:7px}.banner{padding:21px 24px}.banner h1{font-size:1.56rem}.banner p{max-width:68%;font-size:.88rem}.art{width:48%;right:-5%;opacity:.93}.action{margin-top:19px}.heading{gap:12px}.qline{grid-template-columns:1fr auto auto 14px;gap:10px 12px}.qline strong{grid-column:1/5;grid-row:1;font-size:1rem}.qline .tag{grid-column:1}.meta{font-size:.82rem}.chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:thin;padding:1px 0 5px;margin-bottom:10px}.chip{padding:7px 13px}main{margin-top:18px}.heading h1{font-size:1.35rem}.source{padding:15px}.heading .row{flex-wrap:wrap}.search{flex:1;min-width:220px}.practice .between{gap:6px}.practice .meta{font-size:.79rem}}
 @media(max-width:580px){.road{grid-template-columns:1fr}.nav{font-size:.86rem}.nav svg{display:none}.banner{padding:20px}.action .btn{min-width:120px;padding:8px 12px}.art{right:-9%;width:51%;top:38%}.heading>.row{width:100%}.heading .search{width:100%;min-width:155px}.graph{gap:8px}.local{gap:4px}.stats{padding:14px}.qline{gap:10px 6px;padding:17px 15px}.qline .tag{font-size:.77rem;padding:4px 7px}.wide{display:none}.narrow{display:inline}.select select{padding-left:9px;padding-right:30px}.btn{font-size:.9rem;padding:9px 13px}.grades{gap:6px;font-size:.89rem}.practice .btn{padding:9px 12px}.practice .panel{padding:17px}.tip{font-size:.86rem}.meta,.status{font-size:.79rem}.tag{font-size:.8rem}.practice>.between{font-size:.87rem}.result{font-size:.9rem}.time{gap:4px}}
 </style>
-<link rel="stylesheet" href="./theme.css">
+<link rel="stylesheet" href="./theme.css?v=20261231-2">
 </head>
 <body><header><div id="top" class="wrap top"></div></header><main id="app"></main><footer>选题参考小林面试笔记、技术规范与工程实践<br>自评进度仅存本机 · 新草稿刷新后清空</footer>
 <dialog id="replace" aria-labelledby="replace-title">
@@ -28,5 +28,15 @@ footer{text-align:center;margin:28px auto;padding:0 16px}footer b{font-weight:60
 <p>上次未完成的练习将结束，已评分的记录会保留。</p>
 <div class="row"><button class="btn ghost" id="cancel" autofocus>取消</button><button class="btn" id="accept">开始新练习</button></div>
 </dialog>
-<script type="module" src="./app.js?v=20261231"></script>
+<dialog id="manual-copy" aria-labelledby="copy-title" aria-describedby="copy-help">
+ <h2 id="copy-title">手动复制判题内容</h2>
+ <p id="copy-help">浏览器未能自动复制。请用系统的复制命令或长按复制，再打开 ChatGPT，粘贴并发送。</p>
+ <textarea id="prompt-text" aria-label="待复制的判题内容" autocomplete="off" spellcheck="false" readonly></textarea>
+ <div class="row">
+  <button type="button" class="btn ghost" id="select-prompt">全选文本</button>
+  <a class="btn" target="_blank" rel="noopener noreferrer" href="https://chatgpt.com/">打开 ChatGPT ↗</a>
+  <button type="button" id="close-prompt">关闭</button>
+ </div>
+</dialog>
+<script type="module" src="./app.js?v=20261231-2"></script>
 </body></html>
