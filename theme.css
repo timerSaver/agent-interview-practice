@@ -1,0 +1,53 @@
+:root {color-scheme:light; background:#f6f8fc; --surface:white; --field:#f9fbff; --soft:#e7efff; --edge:#b5c4de; --focus:#1c48c9; --primary:#284dcb; --primary-text:#fff}
+body { --dim:#51617d; --line:#d9e1ef }
+[data-theme-switch]{border-radius:24px;min-height:44px;padding:7px 15px;white-space:nowrap;background:var(--soft);color:var(--blue);border:1px solid var(--edge);font-weight:700}
+.mode,.judge-entry{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.mode{justify-content:flex-end}
+.judge-entry{margin-top:18px;gap:8px 14px}
+.judge-entry a{font-weight:650}
+.review{padding:0 18px;margin-bottom:24px;overflow-wrap:anywhere}
+.review summary{font-weight:700;cursor:pointer;min-height:48px;padding:12px 0;color:var(--blue)}
+.review h3{font-size:.95rem;margin-bottom:4px;color:var(--teal)}
+.review section{padding:14px 0;border-top:1px solid var(--line)}
+.review p{line-height:1.85}
+.review p+p{margin-top:8px}
+.review ol{padding-left:24px;margin:0}
+.review li+li{margin-top:6px}
+.review .refs{margin:0 0 15px}
+.practice .refs a{min-height:28px}
+.practice .row,.tip,.action{flex-wrap:wrap}
+.practice .row{gap:10px}
+dialog{width:min(92vw,420px);border:1px solid var(--edge);border-radius:18px;background:var(--surface);color:var(--ink);padding:24px}
+dialog p{margin:12px 0 20px}
+dialog::backdrop{background:#050b19aa}
+input::placeholder,.search input::placeholder,textarea::placeholder,.status{color:var(--dim);opacity:1}
+.btn:not(.ghost):not(.action .btn),.chip.on{background:var(--primary);color:var(--primary-text)}
+button:hover:not(:disabled),a:hover{filter:none;text-decoration:underline;text-underline-offset:4px}
+option{background:var(--surface)}
+summary:focus-visible,.search:focus-within,:is(button,a,input,textarea,select):focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.search input:focus-visible{outline:none}
+.qline:focus-visible,.chip:focus-visible{outline-offset:-4px}
+.banner :focus-visible,.chip.on:focus-visible{outline-color:#ffcc53}
+.btn:focus-visible{box-shadow:0 0 0 2px var(--surface)}
+:root[data-theme=dark]{color-scheme:dark;background:#0c1220;--surface:#141f32;--soft:#223352;--field:#10192b;--edge:#496080;--focus:#ffd27b;--primary:#a0bcff;--primary-text:#102045}
+[data-theme=dark] body{--ink:#f2f5ff;--dim:#b5c3dc;--line:#30415c;--blue:#a5c4ff;--teal:#78e1c8;background:#0c1220}
+[data-theme=dark] :is(header,.panel,.stats,.card,.source,details,.ring>div){background:var(--surface)}
+[data-theme=dark] :is(.chip:not(.on),.ghost,.select:not(.action .select),.search,.practice textarea){background:var(--field);border-color:var(--edge);color:var(--ink)}
+[data-theme=dark] :is(.numbers,.card p,footer b){color:var(--dim)}
+[data-theme=dark] :is(.tip,.heading h1 small,.follow){background:var(--soft);color:#d7e6ff}
+[data-theme=dark] .qline:hover{background:#1d2b43}
+[data-theme=dark] .ring{background:conic-gradient(#83abff var(--pct),#2e4162 0)}
+[data-theme=dark] .rail{background:#354769}
+[data-theme=dark] .rail div{background:#8fb3ff}
+[data-theme=dark] .tag{color:var(--bg);background:color-mix(in srgb,var(--c) 48%,#10192b)}
+[data-theme=dark] :is(.time,.notice button){color:#c0d7ff}
+[data-theme=dark] :is(.notice,.grades button:nth-child(2)){background:#443320;color:#ffdc9d}
+[data-theme=dark] .notice a{color:#c3dcff}
+[data-theme=dark] .bad{color:#ffca86}
+[data-theme=dark] .answer,[data-theme=dark] .grades button:nth-child(3){background:#123539;color:#acf4de}
+[data-theme=dark] .grades button:first-child{background:#482734;color:#ffbec6}
+[data-theme=dark] .action .btn{background:#e6eeff;color:#152e75}
+[data-theme=dark] .chip.on:focus-visible{outline-color:#142040}
+@media(max-width:1040px){.top{flex-wrap:wrap;padding-top:12px;gap:8px}.top nav{order:3;width:100%;justify-content:space-between}.nav{min-height:44px}.mode{gap:8px}.top .local{font-size:.78rem}}
+@media(max-width:580px){.review{padding:0 13px}.mode{gap:5px}.top .local{display:none}.practice textarea,.select select{font-size:16px}.qline{grid-template-columns:minmax(0,1fr) auto auto 13px}.practice>.between{flex-wrap:wrap}.practice .time button{min-width:32px;min-height:40px}.art{opacity:.5}.banner p{max-width:74%}.mark{gap:6px}.nav{font-size:.85rem}.tip{overflow-wrap:anywhere}.tip span{min-width:0}.heading .search{min-width:138px}}
+@media(max-width:365px){.qline{padding:14px 10px}.qline .meta{font-size:.72rem}.nav{font-size:.8rem}.heading .row{flex-wrap:wrap}.banner .btn{min-width:auto}.banner .action{gap:8px}.mark{font-size:1rem}.mode button{padding:6px 10px}.tag{padding:4px 6px}}
